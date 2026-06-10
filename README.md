@@ -2,7 +2,7 @@
 `Always learning | Software Development Engineer`
 
 
-I write code that performs incredibly well while being readable for my fellow developers.
+I want to write code that performs incredibly well while being readable for my fellow developers.
 I'm interested in statistics. I take pride in optimizing pre-existing systems to smooth out their performance, functionality and aesthetic qualities.
 
 
